@@ -1,6 +1,5 @@
 #Doctype
 
-You'll notice the addition of a DOCTYPE up front.
 The World Wide Web Consortium (known as W3C) has a helpful wiki.
 The W3C wiki has a useful [article](https://www.w3.org/wiki/Choosing_the_right_doctype_for_your_HTML_documents) on DOCTYPE which explains that it's used for two things: web browsers use it to determine which rendering mode they should use; markup validators look at the doctype to determine which rules they should check the document against.
 
