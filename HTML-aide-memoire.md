@@ -73,8 +73,10 @@ The W3C wiki explains the description and key words as follows:
 
     <!DOCTYPE html>
     <html lang="en-GB">
+    <head>
     <meta charset="utf-8">
     <title>Scott Colfer - Product Manager</title>
     <meta name=”description” content=”Website for Scott Colfer, Product Manager.”>
     <meta name=”keywords” content=”scott colfer,product, product manager”>
+    </head>
     </html>
