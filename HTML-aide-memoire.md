@@ -31,6 +31,8 @@ The [W3C wiki](https://www.w3.org/wiki/The_HTML_head_element) suggests that the 
 
 #Head
 
+    <head></head>
+
 Here's how the W3C wiki describes the 'head':
 
 > "The head is the place where most of the instructions for the browser are located and where you store extra information — so called meta information — about the document."
