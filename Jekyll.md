@@ -6,3 +6,4 @@
 
 [Pages](https://jekyllrb.com/docs/pages/)
 
+[Sitemaps](http://joelglovier.com/writing/sitemaps-for-jekyll-sites/)
