@@ -2,6 +2,8 @@
 
 Backlog: [here](http://ronjeffries.com/articles/015-10/the-backlog/article.html)
 
+Principles: [https://medium.com/@tomwm/the-purpose-of-principles-81413f742657#.ilotq2boh](here)
+
 Prioritising features: [here](https://blog.intercom.io/prioritising-features-wholl-use-it-how-often/) & [here](https://blog.intercom.io/prioritising-features-wholl-use-it-how-often/)
 
 Roadmaps: [here](http://imanageproducts.uk/2014/02/18/backlog-to-the-future-story-arcs-roadmaps-and-product-themes/), [here](http://www.elezea.com/2015/09/product-vision-okrs-sustainable-roadmap/) and [here](https://medium.com/@dreasaez/how-to-build-a-product-roadmap-everyone-understands-522b36270e5#.rv4toz7e9).
