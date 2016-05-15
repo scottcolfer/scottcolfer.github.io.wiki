@@ -2,7 +2,7 @@
 
 Backlog: [here](http://ronjeffries.com/articles/015-10/the-backlog/article.html)
 
-Principles: [https://medium.com/@tomwm/the-purpose-of-principles-81413f742657#.ilotq2boh](here)
+Principles: [here](https://medium.com/@tomwm/the-purpose-of-principles-81413f742657#.ilotq2boh)
 
 Prioritising features: [here](https://blog.intercom.io/prioritising-features-wholl-use-it-how-often/) & [here](https://blog.intercom.io/prioritising-features-wholl-use-it-how-often/)
 
