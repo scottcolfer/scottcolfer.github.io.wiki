@@ -2,3 +2,4 @@
 
 [Markdown Guide](https://blog.ghost.org/markdown/)
 
+https://daringfireball.net/projects/markdown/basics
